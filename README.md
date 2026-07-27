@@ -1,1 +1,55 @@
 # JS-Exercises2
+
+# JavaScript Loop Exercises 🔁
+
+A collection of JavaScript exercises that demonstrate the use of loops, conditions, prompts, alerts, and functions.
+
+## Description
+
+This project contains solutions for exercises Q7–Q13. Each exercise is written as a separate JavaScript function and can be executed individually through buttons in the HTML page.
+
+The exercises demonstrate:
+- For loops
+- While loops
+- Conditional statements
+- User input using prompts
+- Alerts for displaying results
+- Arrays and calculations
+- Input validation using `isNaN()`
+
+## Exercises Included
+
+### Q7
+Displays numbers from 0 to 5, each in a separate alert window.
+
+### Q8
+Displays numbers from 0 to 5 in a single alert window.
+
+### Q9
+Displays all multiples of 3 between 0 and 20.
+
+### Q10
+Prompts the user for a number between 0 and 100 and keeps asking until a valid number is entered.
+
+### Q11
+Same as Q10 but also handles invalid inputs that are not numbers using `isNaN()`.
+
+### Q12
+Calculates the sum of integers from 0 to the entered number.
+
+### Q13
+Calculates the average of integers from 0 to the entered number.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+
+## How to Run
+
+1. Download or clone the project.
+2. Open `index.html` in a web browser.
+3. Click any button to run the corresponding exercise.
+
+Live Url: https://mayahelmi.github.io/JS-Exercises2/
