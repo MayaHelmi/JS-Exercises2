@@ -8,7 +8,7 @@ function Q7() {
 
 }
 
-
+// from rawan
 // Q8: Display numbers 0 through 5 in a single alert window
 
 function Q8() {
