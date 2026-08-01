@@ -40,6 +40,21 @@ Calculates the sum of integers from 0 to the entered number.
 ### Q13
 Calculates the average of integers from 0 to the entered number.
 
+## Function Exercises (Q1–Q5)
+
+Added on the `functionTask` branch and merged into `main`. They live in the
+`function-exercises/` folder so they sit next to the loop exercises instead of replacing them.
+
+| # | Task | Example |
+|---|------|---------|
+| Q1 | Reverse a number | `532443` → `344235` |
+| Q2 | Loop 0–15 and log odd / even | `0 is even`, `1 is odd`, … |
+| Q3 | Letters in alphabetical order | `Orange` → `aegnor` |
+| Q4 | Insert a dash between each two even numbers | `025468` → `0-254-6-8` |
+| Q5 | `Agechecker` using a ternary operator | `20` → `The user is Adult` |
+
+Live Url: https://mayahelmi.github.io/JS-Exercises2/function-exercises/
+
 ## Technologies Used
 
 - HTML5
